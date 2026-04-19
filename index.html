@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- 1. Metadata for SEO & Technical Performance -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    
+    <!-- Primary SEO Meta Tags -->
+    <title>Eco-Tech Solutions | Sustainable Future Through Innovation</title>
+    <meta name="description" content="Eco-Tech Solutions provides cutting-edge sustainable technology to build a greener tomorrow. Explore our solar, wind, and smart energy management systems.">
+    <meta name="keywords" content="eco-tech, sustainability, green energy, solar power, smart grid, innovation">
+    <meta name="author" content="Eco-Tech Solutions Team">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://eco-tech-solutions.example.com/">
+    <meta property="og:title" content="Eco-Tech Solutions | Sustainable Future Through Innovation">
+    <meta property="og:description" content="Discover how we're revolutionizing the energy industry with sustainable, high-tech solutions.">
+    <meta property="og:image" content="./hero_eco_tech_1776641675074.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://eco-tech-solutions.example.com/">
+    <meta property="twitter:title" content="Eco-Tech Solutions | Sustainable Future Through Innovation">
+    <meta property="twitter:description" content="Discover how we're revolutionizing the energy industry with sustainable, high-tech solutions.">
+    <meta property="twitter:image" content="./hero_eco_tech_1776641675074.png">
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon (Accessibility/SEO best practice) -->
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+
+    <!-- 2. Accessibility: Skip to main content link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- 3. Semantic HTML: Header with Navigation -->
+    <header role="banner">
+        <a href="/" class="logo" aria-label="Eco-Tech Solutions Home">
+            Eco-Tech<span style="color: var(--text-main);">Solutions</span>
+        </a>
+        <nav aria-label="Primary Navigation">
+            <ul>
+                <li><a href="#solutions">Solutions</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 4. Semantic HTML: Main content landmark -->
+    <main id="main-content">
+        
+        <!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-title">
+            <h1 id="hero-title">Engineering a <span style="color: var(--primary);">Greener</span> Tomorrow.</h1>
+            <p>Empowering the world with intelligent energy solutions that are efficient, sustainable, and ready for the next generation.</p>
+            <div class="hero-image-container" style="margin-top: 2rem;">
+                <img src="./hero_eco_tech_1776641675074.png" alt="A futuristic city powered by glowing green energy lines, representing sustainable urban development." style="width: 100%; max-width: 800px; border-radius: 24px; box-shadow: 0 20px 40px rgba(0,0,0,0.5);">
+            </div>
+            <a href="#solutions" class="cta-button" style="margin-top: 3rem;">Explore Our Solutions</a>
+        </section>
+
+        <!-- Solutions Section -->
+        <section id="solutions" class="features" aria-labelledby="solutions-title">
+            <header style="grid-column: 1 / -1; background: transparent; height: auto; position: static; border: none; padding: 0; margin-bottom: 2rem;">
+                <h2 id="solutions-title" style="font-size: 3rem;">Our Innovations</h2>
+            </header>
+            
+            <article class="card">
+                <h3>Solar Intelligence</h3>
+                <p>Advanced photovoltaic systems integrated with AI to maximize energy harvesting even in low-light conditions.</p>
+            </article>
+
+            <article class="card">
+                <h3>Wind Dynamics</h3>
+                <p>Next-generation turbines designed for urban environments, providing quiet and efficient power generation.</p>
+            </article>
+
+            <article class="card">
+                <h3>Smart Grid</h3>
+                <p>Blockchain-powered energy distribution networks that allow local communities to share and trade surplus power.</p>
+            </article>
+        </section>
+
+        <!-- About Section (Semantic Article) -->
+        <article id="about" style="padding: 100px 5%; max-width: 1200px; margin: 0 auto;" aria-labelledby="about-title">
+            <h2 id="about-title" style="font-size: 3rem; margin-bottom: 2rem;">Our Mission</h2>
+            <p style="font-size: 1.2rem; color: var(--text-muted); line-height: 1.8;">
+                At Eco-Tech Solutions, we believe that technology and nature should exist in harmony. Founded in 2024, our team of engineers and environmental scientists are dedicated to solving the world's most pressing energy challenges through innovation and data-driven design.
+            </p>
+        </article>
+
+    </main>
+
+    <!-- 5. Semantic HTML: Footer -->
+    <footer role="contentinfo">
+        <p>&copy; 2026 Eco-Tech Solutions. All rights reserved.</p>
+        <nav aria-label="Footer Navigation" style="margin-top: 1rem;">
+            <ul style="display: flex; justify-content: center; gap: 1rem; list-style: none;">
+                <li><a href="#" style="color: var(--text-muted);">Privacy Policy</a></li>
+                <li><a href="#" style="color: var(--text-muted);">Terms of Service</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+</body>
+</html>
